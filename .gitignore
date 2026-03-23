@@ -1,0 +1,140 @@
+# ============ Python 核心 ============
+# 字节编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python 解释器
+.Python
+
+# ============ 虚拟环境 ============
+# venv / virtualenv
+venv/
+ENV/
+env/
+.venv/
+
+# virtualenvwrapper
+.env/
+
+# conda
+conda-env.yml
+
+# ============ 依赖管理 ============
+# pip
+*.egg-info/
+eggs/
+dist/
+build/
+wheels/
+*.egg
+
+# poetry
+poetry.lock
+
+# pipenv
+Pipfile.lock
+
+# ============ 测试与覆盖率 ============
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# 覆盖率报告
+coverage.xml
+*.cover
+*.py,cover
+
+# ============ IDE 与编辑器 ============
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# ============ 操作系统 ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============ 日志与临时文件 ============
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+# ============ 环境与敏感信息 ============
+# 环境变量
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# 密钥与配置
+*.pem
+*.key
+secrets/
+credentials/
+
+# ============ 数据库 ============
+*.db
+*.sqlite
+*.sqlite3
+*.db.sqlite3
+db.sqlite3
+
+# ============ Jupyter Notebook ============
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============ 文档构建 ============
+# Sphinx
+docs/_build/
+
+# MkDocs
+site/
+
+# ============ 其他 ============
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytype
+.pytype/
+
+# Ruff
+.ruff_cache/
+
+# 上传到 PyPI 时忽略
+.twine
